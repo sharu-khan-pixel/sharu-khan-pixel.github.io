@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of SHARU KHAN F K — Computer Science and Engineering Student, Java Developer, AI/ML Enthusiast, and Salesforce Developer." />
+  <title>SHARU KHAN F K | Portfolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header sticky-top" id="siteHeader">
+    <nav class="navbar navbar-expand-xl py-2" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+          <span class="brand-mark">SK</span>
+          <span class="brand-name">SHARU KHAN <span class="text-gradient">F K</span></span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-xl-3">
+          <button
+            type="button"
+            class="btn btn-icon theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle light and dark theme"
+            title="Switch theme"
+          >
+            <i class="bi bi-sun-fill icon-sun" aria-hidden="true"></i>
+            <i class="bi bi-moon-stars-fill icon-moon" aria-hidden="true"></i>
+          </button>
+
+          <button
+            class="navbar-toggler custom-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-xl-2" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-xl-0 gap-xl-1">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+            <li class="nav-item"><a class="nav-link" href="#training">Training</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="hero-badge mb-3 reveal">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Coimbatore, Tamil Nadu &middot; Campus Placement Portfolio</span>
+            </div>
+
+            <h1 class="hero-title mb-3 reveal">
+              SHARU KHAN <span class="text-gradient">F K</span>
+            </h1>
+
+            <p class="hero-subtitle mb-2 reveal">
+              Computer Science and Engineering Student
+            </p>
+
+            <p class="hero-roles mb-3 reveal">
+              Java Developer <span class="role-sep" aria-hidden="true">|</span>
+              Interested in AI/ML and Salesforce Development
+            </p>
+
+            <!-- Typing Animation Bar -->
+            <div class="typing-bar mb-4 reveal" aria-live="polite">
+              <span class="typing-prompt"><i class="bi bi-terminal me-2" aria-hidden="true"></i>role &gt;</span>
+              <span id="typedRole" class="typed-text">Java Developer</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="d-flex flex-wrap align-items-center gap-3 mb-4 reveal">
+              <a href="#projects" class="btn btn-primary-gradient btn-lg">
+                <span>Explore My Work</span>
+                <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+              </a>
+
+              <!-- Place your resume PDF inside assets/ as Sharu_Khan_F_K_Resume.pdf -->
+              <a
+                href="assets/Sharu_Khan_F_K_Resume.pdf"
+                download="Sharu_Khan_F_K_Resume.pdf"
+                id="downloadResumeBtn"
+                class="btn btn-outline-accent btn-lg"
+              >
+                <i class="bi bi-download me-2" aria-hidden="true"></i>
+                <span>Download Resume</span>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="d-flex flex-wrap align-items-center gap-3 reveal">
+              <span class="social-label">Connect With Me</span>
+              <a
+                href="https://www.linkedin.com/in/sharu-khan-f-k-6638742a5/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-social"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://github.com/sharu-khan-pixel"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-social"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <i class="bi bi-github" aria-hidden="true"></i>
+              </a>
+              <a
+                href="mailto:sharukhan.f.k.2007@gmail.com"
+                class="btn-social"
+                aria-label="Send Email"
+                title="sharukhan.f.k.2007@gmail.com"
+              >
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Developer-Themed Visual Element -->
+          <div class="col-lg-5 reveal">
+            <div class="code-window" role="region" aria-label="Developer profile summary code card">
+              <div class="code-window-header">
+                <div class="window-dots" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="code-tabs" role="tablist" aria-label="Profile views">
+                  <button
+                    type="button"
+                    class="code-tab active"
+                    data-code-tab="java"
+                    role="tab"
+                    aria-selected="true"
+                  >
+                    Developer.java
+                  </button>
+                  <button
+                    type="button"
+                    class="code-tab"
+                    data-code-tab="json"
+                    role="tab"
+                    aria-selected="false"
+                  >
+                    profile.json
+                  </button>
+                </div>
+              </div>
+
+              <div class="code-window-body">
+                <pre class="code-panel active" id="codePanelJava"><code><span class="tok-kw">public class</span> <span class="tok-cls">SharuKhanFK</span> {
+  <span class="tok-kw">String</span> <span class="tok-var">degree</span>   = <span class="tok-str">"B.E. Computer Science &amp; Engg"</span>;
+  <span class="tok-kw">String</span> <span class="tok-var">diploma</span>  = <span class="tok-str">"AI &amp; Machine Learning (90.89%)"</span>;
+  <span class="tok-kw">double</span> <span class="tok-var">cgpa</span>     = <span class="tok-num">8.19</span>;
+  <span class="tok-kw">String</span> <span class="tok-var">location</span> = <span class="tok-str">"Coimbatore, Tamil Nadu"</span>;
+
+  <span class="tok-kw">String[]</span> <span class="tok-var">focus</span> = {
+    <span class="tok-str">"Java &amp; DSA"</span>,
+    <span class="tok-str">"AI / Machine Learning"</span>,
+    <span class="tok-str">"Salesforce Platform"</span>,
+    <span class="tok-str">"Web &amp; Databases"</span>
+  };
+}</code></pre>
+
+                <pre class="code-panel" id="codePanelJson"><code>{
+  <span class="tok-var">"name"</span>: <span class="tok-str">"SHARU KHAN F K"</span>,
+  <span class="tok-var">"college"</span>: <span class="tok-str">"KPR Institute of Engg &amp; Tech"</span>,
+  <span class="tok-var">"polytechnic"</span>: <span class="tok-str">"Thiagarajar Polytechnic College"</span>,
+  <span class="tok-var">"internships"</span>: [
+    <span class="tok-str">"Yelkom Technologies (Full Stack Java)"</span>,
+    <span class="tok-str">"Appin Technology (Frontend)"</span>
+  ],
+  <span class="tok-var">"cloud"</span>: [<span class="tok-str">"AWS"</span>, <span class="tok-str">"Docker"</span>]
+}</code></pre>
+              </div>
+
+              <div class="code-window-footer">
+                <span><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Coimbatore, TN</span>
+                <span><i class="bi bi-mortarboard me-1" aria-hidden="true"></i>B.E. CSE (2025–2028)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Profile</span>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-4 reveal">
+            <div class="surface-card profile-photo-card h-100 p-3 p-md-4 d-flex flex-column justify-content-between">
+              <div class="profile-photo-frame">
+                <img
+                  src="assets/profile.jpg"
+                  alt="SHARU KHAN F K"
+                  class="profile-portrait"
+                  loading="lazy"
+                />
+              </div>
+              <div class="profile-photo-caption pt-3 d-flex flex-column gap-2">
+                <div class="d-flex align-items-center justify-content-between gap-2">
+                  <div>
+                    <div class="fw-bold">SHARU KHAN F K</div>
+                    <div class="small text-secondary-custom">B.E. CSE &middot; Coimbatore</div>
+                  </div>
+                  <span class="profile-status-pill">2025&ndash;2028</span>
+                </div>
+                <div class="pt-2 border-top border-subtle small text-secondary-custom">
+                  <i class="bi bi-briefcase me-1 text-accent" aria-hidden="true"></i>Preparing for Campus Placements
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8 reveal d-flex flex-column gap-4">
+            <div class="surface-card p-4 p-md-5 flex-grow-1 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="card-heading mb-3">
+                  <i class="bi bi-person-badge me-2 text-accent" aria-hidden="true"></i>Professional Summary
+                </h3>
+                <p class="about-lead mb-4">
+                  Computer Science and Engineering student with a Diploma in Artificial Intelligence and Machine Learning. Strong foundation in Java programming, Data Structures and Algorithms, coding and problem-solving. Knowledge of AI/ML, Salesforce development, web technologies and database management, with practical experience through projects and internships.
+                </p>
+              </div>
+              <div class="d-flex flex-wrap gap-2 pt-2">
+                <span class="info-pill"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Coimbatore, Tamil Nadu</span>
+                <span class="info-pill"><i class="bi bi-code-slash me-1" aria-hidden="true"></i>Java &amp; DSA</span>
+                <span class="info-pill"><i class="bi bi-cpu me-1" aria-hidden="true"></i>AI &amp; Machine Learning</span>
+                <span class="info-pill"><i class="bi bi-cloud-check me-1" aria-hidden="true"></i>Salesforce Platform</span>
+              </div>
+            </div>
+
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="surface-card p-4 h-100">
+                  <div class="d-flex align-items-start gap-3">
+                    <div class="icon-box"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div>
+                    <div>
+                      <span class="meta-label">Current Degree</span>
+                      <h4 class="h6 fw-bold mb-1">B.E. Computer Science and Engineering</h4>
+                      <p class="small text-secondary-custom mb-0">KPR Institute of Engineering and Technology (2025–2028) &middot; CGPA: 8.19/10</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="surface-card p-4 h-100">
+                  <div class="d-flex align-items-start gap-3">
+                    <div class="icon-box icon-box-purple"><i class="bi bi-diagram-3-fill" aria-hidden="true"></i></div>
+                    <div>
+                      <span class="meta-label">Diploma Background</span>
+                      <h4 class="h6 fw-bold mb-1">Diploma in Artificial Intelligence &amp; Machine Learning</h4>
+                      <p class="small text-secondary-custom mb-0">Thiagarajar Polytechnic College, Salem (2022–2025) &middot; 90.89%</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section-pad section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Capabilities</span>
+          <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+          <p class="section-desc">Core technologies, platforms, and engineering fundamentals across my academic work, projects, and internships.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-4 reveal">
+            <div class="surface-card skill-card h-100 p-4">
+              <div class="skill-card-head">
+                <div class="icon-box"><i class="bi bi-braces" aria-hidden="true"></i></div>
+                <h3 class="h5 fw-bold mb-0">Programming Languages</h3>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-chip">Java</span>
+                <span class="skill-chip">C</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4 reveal">
+            <div class="surface-card skill-card h-100 p-4">
+              <div class="skill-card-head">
+                <div class="icon-box icon-box-purple"><i class="bi bi-terminal-fill" aria-hidden="true"></i></div>
+                <h3 class="h5 fw-bold mb-0">Query Language</h3>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-chip">SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4 reveal">
+            <div class="surface-card skill-card h-100 p-4">
+              <div class="skill-card-head">
+                <div class="icon-box"><i class="bi bi-cpu-fill" aria-hidden="true"></i></div>
+                <h3 class="h5 fw-bold mb-0">AI &amp; Machine Learning</h3>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-chip">Machine Learning</span>
+                <span class="skill-chip">Supervised Learning</span>
+                <span class="skill-chip">Unsupervised Learning</span>
+                <span class="skill-chip">Data Preprocessing</span>
+                <span class="skill-chip">Model Training and Evaluation</span>
+                <span class="skill-chip">Anomaly Detection</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-6 reveal">
+            <div class="surface-card skill-card h-100 p-4">
+              <div class="skill-card-head">
+                <div class="icon-box icon-box-purple"><i class="bi bi-cloud-fill" aria-hidden="true"></i></div>
+                <h3 class="h5 fw-bold mb-0">Salesforce</h3>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-chip">Apex</span>
+                <span class="skill-chip">SOQL</span>
+                <span class="skill-chip">SOSL</span>
+                <span class="skill-chip">Apex Triggers</span>
+                <span class="skill-chip">Lightning Web Components (LWC)</span>
+                <span class="skill-chip">Flows</span>
+                <span class="skill-chip">Data Modeling</span>
+                <span class="skill-chip">Data Security</span>
+                <span class="skill-chip">Platform Configuration</span>
+                <span class="skill-chip">Apex Integration</span>
+                <span class="skill-chip">Testing and Debugging</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-6 reveal">
+            <div class="surface-card skill-card h-100 p-4">
+              <div class="skill-card-head">
+                <div class="icon-box"><i class="bi bi-lightbulb-fill" aria-hidden="true"></i></div>
+                <h3 class="h5 fw-bold mb-0">Core Concepts</h3>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-chip">Object-Oriented Programming</span>
+                <span class="skill-chip">Data Structures and Algorithms</span>
+                <span class="skill-chip">Problem-Solving</span>
+                <span class="skill-chip">Logical Thinking</span>
+                <span class="skill-chip">REST APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4 reveal">
+            <div class="surface-card skill-card h-100 p-4">
+              <div class="skill-card-head">
+                <div class="icon-box icon-box-purple"><i class="bi bi-window-sidebar" aria-hidden="true"></i></div>
+                <h3 class="h5 fw-bold mb-0">Web Technologies</h3>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-chip">HTML5</span>
+                <span class="skill-chip">CSS3</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">PHP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4 reveal">
+            <div class="surface-card skill-card h-100 p-4">
+              <div class="skill-card-head">
+                <div class="icon-box"><i class="bi bi-database-fill" aria-hidden="true"></i></div>
+                <h3 class="h5 fw-bold mb-0">Databases</h3>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-chip">Oracle Database</span>
+                <span class="skill-chip">MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-4 reveal">
+            <div class="surface-card skill-card h-100 p-4">
+              <div class="skill-card-head">
+                <div class="icon-box icon-box-purple"><i class="bi bi-box-seam-fill" aria-hidden="true"></i></div>
+                <h3 class="h5 fw-bold mb-0">Cloud &amp; Tools</h3>
+              </div>
+              <div class="skill-tags">
+                <span class="skill-chip">AWS</span>
+                <span class="skill-chip">Docker</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <div class="section-header d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 reveal">
+          <div>
+            <span class="section-eyebrow">03 / Engineering Work</span>
+            <h2 class="section-title mb-1">Featured <span class="text-gradient">Projects</span></h2>
+            <p class="section-desc mb-0">Hands-on projects across AI/ML automation, security systems, web portals, and IoT hardware.</p>
+          </div>
+          <a
+            href="https://github.com/sharu-khan-pixel"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-accent btn-sm align-self-start align-self-md-end"
+          >
+            <i class="bi bi-github me-2" aria-hidden="true"></i>GitHub Profile
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-lg-6 reveal">
+            <article class="surface-card project-card h-100" data-repo-url="">
+              <div class="project-media">
+                <img
+                  src="assets/project-log-anomaly.svg"
+                  alt="Illustration of AI-Based Log Anomaly Detection and Auto-Healing System"
+                  class="img-fluid"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body p-4">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">AI-Based Log Anomaly Detection and Auto-Healing System</h3>
+                </div>
+                <p class="project-desc mb-3">
+                  Implemented log anomaly detection using the Isolation Forest algorithm and automated Docker container recovery.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Machine Learning</span>
+                  <span class="tech-tag">AWS EC2</span>
+                  <span class="tech-tag">Docker</span>
+                  <span class="tech-tag">Streamlit</span>
+                </div>
+                <div class="project-actions"></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-lg-6 reveal">
+            <article class="surface-card project-card h-100" data-repo-url="">
+              <div class="project-media">
+                <img
+                  src="assets/project-sentinelmind.svg"
+                  alt="Illustration of SentinelMind Autonomous AI Security Agent"
+                  class="img-fluid"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body p-4">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">SentinelMind &ndash; Autonomous AI Security Agent</h3>
+                </div>
+                <p class="project-desc mb-3">
+                  Contributed to the Security Actuator module for system logging and firewall response execution.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">AI</span>
+                  <span class="tech-tag">Streamlit</span>
+                </div>
+                <div class="project-actions"></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-lg-6 reveal">
+            <article class="surface-card project-card h-100" data-repo-url="">
+              <div class="project-media">
+                <img
+                  src="assets/project-hostelcare.svg"
+                  alt="Illustration of HostelCare Maintenance Portal"
+                  class="img-fluid"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body p-4">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">HostelCare &ndash; Hostel Maintenance Portal</h3>
+                </div>
+                <p class="project-desc mb-3">
+                  Developed a web portal for reporting hostel maintenance issues and tracking their status.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">PostgreSQL</span>
+                </div>
+                <div class="project-actions"></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-lg-6 reveal">
+            <article class="surface-card project-card h-100" data-repo-url="">
+              <div class="project-media">
+                <img
+                  src="assets/project-smart-relay.svg"
+                  alt="Illustration of Voice Activated Smart Relay IoT System"
+                  class="img-fluid"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body p-4">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Voice Activated Smart Relay</h3>
+                </div>
+                <p class="project-desc mb-3">
+                  Worked on a voice-controlled appliance automation system using smart relay technology.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">ESP8266</span>
+                  <span class="tech-tag">Google Assistant</span>
+                  <span class="tech-tag">Wi-Fi</span>
+                  <span class="tech-tag">Relay Module</span>
+                </div>
+                <div class="project-actions"></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERNSHIP EXPERIENCE SECTION -->
+    <section id="experience" class="section-pad section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Industry Exposure</span>
+          <h2 class="section-title">Internship <span class="text-gradient">Experience</span></h2>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="surface-card p-4">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <div>
+                  <h3 class="h5 fw-bold mb-1">Full Stack Java Internship</h3>
+                  <p class="mb-0 fw-medium text-accent">
+                    <i class="bi bi-building me-2" aria-hidden="true"></i>Yelkom Technologies Private Limited, Coimbatore
+                  </p>
+                </div>
+                <div class="text-md-end">
+                  <span class="period-badge">December 2025 &ndash; January 2026</span>
+                  <div class="small text-secondary-custom mt-1">Duration: 1 Month</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="surface-card p-4">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <div>
+                  <h3 class="h5 fw-bold mb-1">Frontend Development Internship</h3>
+                  <p class="mb-0 fw-medium text-accent">
+                    <i class="bi bi-building me-2" aria-hidden="true"></i>Appin Technology, Coimbatore
+                  </p>
+                </div>
+                <div class="text-md-end">
+                  <span class="period-badge">January 2026</span>
+                  <div class="small text-secondary-custom mt-1">Duration: 15 Days</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION SECTION -->
+    <section id="education" class="section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Academics</span>
+          <h2 class="section-title">Academic <span class="text-gradient">Education</span></h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 reveal">
+            <div class="surface-card edu-card h-100 p-4 p-md-5">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="icon-box"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div>
+                <span class="period-badge">2025 &ndash; 2028</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">B.E. Computer Science and Engineering</h3>
+              <p class="text-secondary-custom mb-4">KPR Institute of Engineering and Technology, Coimbatore</p>
+              <div class="score-pill">
+                <i class="bi bi-award-fill me-2" aria-hidden="true"></i>CGPA: 8.19/10
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 reveal">
+            <div class="surface-card edu-card h-100 p-4 p-md-5">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="icon-box icon-box-purple"><i class="bi bi-cpu-fill" aria-hidden="true"></i></div>
+                <span class="period-badge">2022 &ndash; 2025</span>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Diploma in Artificial Intelligence and Machine Learning</h3>
+              <p class="text-secondary-custom mb-4">Thiagarajar Polytechnic College, Salem</p>
+              <div class="score-pill">
+                <i class="bi bi-award-fill me-2" aria-hidden="true"></i>Percentage: 90.89%
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section-pad section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Verified Credentials</span>
+          <h2 class="section-title">Completed <span class="text-gradient">Certifications</span></h2>
+          <p class="section-desc">Organized by domain. Credential URLs can be attached directly via each item's <code>data-cert-url</code> attribute.</p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="cert-filters d-flex flex-wrap gap-2 mb-4 reveal" role="group" aria-label="Filter certifications by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Categories</button>
+          <button type="button" class="filter-btn" data-filter="aws-ai">AWS &amp; AI</button>
+          <button type="button" class="filter-btn" data-filter="java">Java &amp; Programming</button>
+          <button type="button" class="filter-btn" data-filter="dsa-db">Data Structures &amp; Databases</button>
+          <button type="button" class="filter-btn" data-filter="web">Software &amp; Web</button>
+          <button type="button" class="filter-btn" data-filter="nptel">NPTEL</button>
+        </div>
+
+        <div class="row g-4" id="certificationsGrid">
+          <!-- AWS & AI -->
+          <div class="col-md-6 col-lg-4 cert-category-col reveal" data-category="aws-ai">
+            <div class="surface-card cert-card h-100 p-4">
+              <div class="cert-cat-head mb-3">
+                <i class="bi bi-cloud-check-fill text-accent" aria-hidden="true"></i>
+                <h3 class="h6 fw-bold mb-0 text-uppercase tracking-wide">AWS &amp; AI</h3>
+              </div>
+              <ul class="cert-list list-unstyled mb-0">
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">AWS Cloud Practitioner Essentials</span>
+                    <span class="cert-issuer">AWS</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">AWS AI Practitioner Challenge</span>
+                    <span class="cert-issuer">Udacity</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Java & Programming -->
+          <div class="col-md-6 col-lg-4 cert-category-col reveal" data-category="java">
+            <div class="surface-card cert-card h-100 p-4">
+              <div class="cert-cat-head mb-3">
+                <i class="bi bi-filetype-java text-accent" aria-hidden="true"></i>
+                <h3 class="h6 fw-bold mb-0 text-uppercase tracking-wide">Java &amp; Programming</h3>
+              </div>
+              <ul class="cert-list list-unstyled mb-0">
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Java Foundation Certification</span>
+                    <span class="cert-issuer">Infosys Springboard</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Java Programming</span>
+                    <span class="cert-issuer">CodeTantra</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Mastering the Fundamentals</span>
+                    <span class="cert-issuer">Scaler</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Learn Java and Java Problem Solving</span>
+                    <span class="cert-issuer">CodeChef</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Data Structures & Databases -->
+          <div class="col-md-6 col-lg-4 cert-category-col reveal" data-category="dsa-db">
+            <div class="surface-card cert-card h-100 p-4">
+              <div class="cert-cat-head mb-3">
+                <i class="bi bi-diagram-2-fill text-accent" aria-hidden="true"></i>
+                <h3 class="h6 fw-bold mb-0 text-uppercase tracking-wide">Data Structures &amp; Databases</h3>
+              </div>
+              <ul class="cert-list list-unstyled mb-0">
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Data Structures and Algorithms using Java</span>
+                    <span class="cert-issuer">Infosys Springboard</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">DBMS Part 1 and 2</span>
+                    <span class="cert-issuer">Infosys Springboard</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Introduction to NoSQL Databases</span>
+                    <span class="cert-issuer">Infosys Springboard</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Software & Web -->
+          <div class="col-md-6 col-lg-6 cert-category-col reveal" data-category="web">
+            <div class="surface-card cert-card h-100 p-4">
+              <div class="cert-cat-head mb-3">
+                <i class="bi bi-code-square text-accent" aria-hidden="true"></i>
+                <h3 class="h6 fw-bold mb-0 text-uppercase tracking-wide">Software &amp; Web</h3>
+              </div>
+              <ul class="cert-list list-unstyled mb-0">
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Software Engineering and Agile Software Development</span>
+                    <span class="cert-issuer">Infosys Springboard</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Agile Scrum in Practice</span>
+                    <span class="cert-issuer">Infosys Springboard</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">HTML5, CSS3 and JavaScript</span>
+                    <span class="cert-issuer">Infosys Springboard</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- NPTEL -->
+          <div class="col-md-6 col-lg-6 cert-category-col reveal" data-category="nptel">
+            <div class="surface-card cert-card h-100 p-4">
+              <div class="cert-cat-head mb-3">
+                <i class="bi bi-patch-check-fill text-accent" aria-hidden="true"></i>
+                <h3 class="h6 fw-bold mb-0 text-uppercase tracking-wide">NPTEL</h3>
+              </div>
+              <ul class="cert-list list-unstyled mb-0">
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Digital Transformation and Technological Innovation</span>
+                    <span class="cert-issuer">NPTEL &middot; Elite + Silver, 84%</span>
+                  </div>
+                </li>
+                <li class="cert-item" data-cert-url="">
+                  <div class="cert-info">
+                    <span class="cert-title">Introduction to Large Language Models</span>
+                    <span class="cert-issuer">NPTEL &middot; 69%</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TRAINING AND WORKSHOPS SECTION -->
+    <section id="training" class="section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 / Continuous Learning</span>
+          <h2 class="section-title">Training &amp; <span class="text-gradient">Workshops</span></h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-7 reveal">
+            <div class="surface-card h-100 p-4 p-md-5">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="icon-box"><i class="bi bi-cloud-arrow-up-fill" aria-hidden="true"></i></div>
+                  <div>
+                    <h3 class="h5 fw-bold mb-1">Salesforce Platform Developer I Training</h3>
+                    <span class="training-status-badge">
+                      <i class="bi bi-clock-history me-1" aria-hidden="true"></i>Training Completed &middot; Certification Exam Planned
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-secondary-custom mb-3">
+                Completed structured training covering core Salesforce development concepts and platform architecture:
+              </p>
+
+              <div class="skill-tags mb-3">
+                <span class="skill-chip">Apex</span>
+                <span class="skill-chip">SOQL</span>
+                <span class="skill-chip">Triggers</span>
+                <span class="skill-chip">LWC</span>
+                <span class="skill-chip">Flows</span>
+                <span class="skill-chip">Data Modeling</span>
+                <span class="skill-chip">Data Security</span>
+                <span class="skill-chip">Platform Configuration</span>
+                <span class="skill-chip">Apex Integration</span>
+              </div>
+
+              <p class="small note-box mb-0">
+                <i class="bi bi-info-circle me-2" aria-hidden="true"></i>
+                Note: Completed Salesforce Platform Developer I training; the Salesforce global certification examination is planned and not yet achieved.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal">
+            <div class="surface-card h-100 p-4 p-md-5 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex align-items-center gap-3 mb-4">
+                  <div class="icon-box icon-box-purple"><i class="bi bi-easel2-fill" aria-hidden="true"></i></div>
+                  <h3 class="h5 fw-bold mb-0">Additional Workshops</h3>
+                </div>
+
+                <div class="workshop-item mb-4">
+                  <h4 class="h6 fw-bold mb-1">UI Design using Flutter</h4>
+                  <p class="small text-secondary-custom mb-0">
+                    <i class="bi bi-geo me-1 text-accent" aria-hidden="true"></i>iROHUB Infotech
+                  </p>
+                </div>
+
+                <div class="workshop-item">
+                  <h4 class="h6 fw-bold mb-1">Frontend Development and Placement Training</h4>
+                  <p class="small text-secondary-custom mb-0">
+                    <i class="bi bi-geo me-1 text-accent" aria-hidden="true"></i>Appin Technology
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section-pad section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">08 / Get In Touch</span>
+          <h2 class="section-title">Contact <span class="text-gradient">Me</span></h2>
+          <p class="section-desc">Open to campus placement opportunities, software engineering interviews, and technical collaborations.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5 reveal">
+            <div class="surface-card h-100 p-4 p-md-5 d-flex flex-column justify-content-between gap-4">
+              <div class="d-flex flex-column gap-4">
+                <div class="contact-item">
+                  <div class="icon-box"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></div>
+                  <div>
+                    <span class="meta-label">Location</span>
+                    <div class="fw-semibold">Coimbatore, Tamil Nadu</div>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="icon-box icon-box-purple"><i class="bi bi-telephone-fill" aria-hidden="true"></i></div>
+                  <div>
+                    <span class="meta-label">Phone</span>
+                    <a href="tel:+919363008565" class="contact-link fw-semibold">9363008565</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="icon-box"><i class="bi bi-envelope-fill" aria-hidden="true"></i></div>
+                  <div class="flex-grow-1 min-w-0">
+                    <span class="meta-label">Email</span>
+                    <div class="d-flex align-items-center flex-wrap gap-2">
+                      <a href="mailto:sharukhan.f.k.2007@gmail.com" class="contact-link fw-semibold text-break">sharukhan.f.k.2007@gmail.com</a>
+                      <button
+                        type="button"
+                        class="btn btn-copy"
+                        id="copyEmailBtn"
+                        aria-label="Copy email address"
+                        title="Copy email"
+                      >
+                        <i class="bi bi-clipboard" aria-hidden="true"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-3 border-top border-subtle">
+                <span class="meta-label d-block mb-3">Professional Profiles</span>
+                <div class="d-flex flex-wrap gap-3">
+                  <a
+                    href="https://www.linkedin.com/in/sharu-khan-f-k-6638742a5/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-accent"
+                  >
+                    <i class="bi bi-linkedin me-2" aria-hidden="true"></i>LinkedIn
+                  </a>
+                  <a
+                    href="https://github.com/sharu-khan-pixel"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline-accent"
+                  >
+                    <i class="bi bi-github me-2" aria-hidden="true"></i>GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="surface-card h-100 p-4 p-md-5">
+              <h3 class="h5 fw-bold mb-2">Send a Direct Email</h3>
+              <p class="small text-secondary-custom mb-4">Fill out the fields below to compose a pre-filled message in your default email client.</p>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="senderName" class="form-label small fw-medium">Your Name</label>
+                    <input type="text" class="form-control custom-input" id="senderName" placeholder="Recruiter / Hiring Manager" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="senderEmail" class="form-label small fw-medium">Your Email</label>
+                    <input type="email" class="form-control custom-input" id="senderEmail" placeholder="name@company.com" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="emailSubject" class="form-label small fw-medium">Subject</label>
+                    <input type="text" class="form-control custom-input" id="emailSubject" placeholder="Campus Placement / Interview Opportunity" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="emailMessage" class="form-label small fw-medium">Message</label>
+                    <textarea class="form-control custom-input" id="emailMessage" rows="4" placeholder="Write your message here..." required></textarea>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap align-items-center gap-3 mt-2">
+                    <button type="submit" class="btn btn-primary-gradient">
+                      <i class="bi bi-send-fill me-2" aria-hidden="true"></i>Open Email Client
+                    </button>
+                    <a href="mailto:sharukhan.f.k.2007@gmail.com" class="btn btn-link contact-direct-link p-0">
+                      Or email directly &rarr;
+                    </a>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <p class="mb-0 small text-secondary-custom">
+        &copy; <span id="currentYear">2026</span> SHARU KHAN F K &middot; Coimbatore, Tamil Nadu
+      </p>
+      <div class="d-flex align-items-center gap-3 small">
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#certifications" class="footer-link">Certifications</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    id="backToTop"
+    class="btn-back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3" style="z-index: 1090;">
+    <div id="appToast" class="toast custom-toast align-items-center border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body" id="appToastBody">Notification</div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Custom Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

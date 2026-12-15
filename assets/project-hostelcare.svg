@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1325"/>
+      <stop offset="100%" stop-color="#111C38"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="16" fill="url(#bg3)"/>
+  <!-- Portal Window -->
+  <rect x="56" y="42" width="528" height="276" rx="14" fill="#090F20" stroke="#24345C" stroke-width="1.5"/>
+  <rect x="56" y="42" width="528" height="38" rx="14" fill="#0F1933"/>
+  <circle cx="80" cy="61" r="5" fill="#64748B"/>
+  <circle cx="98" cy="61" r="5" fill="#64748B"/>
+  <circle cx="116" cy="61" r="5" fill="#64748B"/>
+  <text x="142" y="65" font-family="sans-serif" font-weight="600" font-size="12" fill="#CBD5E1">HostelCare · Maintenance Portal</text>
+  <!-- Sidebar -->
+  <rect x="74" y="96" width="124" height="202" rx="10" fill="#0E172E"/>
+  <rect x="88" y="114" width="96" height="24" rx="6" fill="url(#accent3)"/>
+  <text x="102" y="130" font-family="sans-serif" font-weight="600" font-size="11" fill="#FFFFFF">+ Report Issue</text>
+  <rect x="88" y="154" width="84" height="10" rx="5" fill="#1E293B"/>
+  <rect x="88" y="176" width="70" height="10" rx="5" fill="#1E293B"/>
+  <rect x="88" y="198" width="90" height="10" rx="5" fill="#1E293B"/>
+  <!-- Issue Cards -->
+  <rect x="216" y="96" width="346" height="58" rx="10" fill="#0E172E" stroke="#1E3A5F"/>
+  <text x="234" y="121" font-family="sans-serif" font-weight="600" font-size="13" fill="#E2E8F0">Electrical · Room B-204</text>
+  <text x="234" y="140" font-family="monospace" font-size="11" fill="#94A3B8">Ticket #HC-108 · PostgreSQL</text>
+  <rect x="466" y="113" width="80" height="24" rx="12" fill="#064E3B"/>
+  <text x="506" y="129" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="11" fill="#34D399">Resolved</text>
+
+  <rect x="216" y="168" width="346" height="58" rx="10" fill="#0E172E" stroke="#1E3A5F"/>
+  <text x="234" y="193" font-family="sans-serif" font-weight="600" font-size="13" fill="#E2E8F0">Plumbing · Block A Washroom</text>
+  <text x="234" y="212" font-family="monospace" font-size="11" fill="#94A3B8">Ticket #HC-114 · Assigned</text>
+  <rect x="458" y="185" width="88" height="24" rx="12" fill="#1E3A8A"/>
+  <text x="502" y="201" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="11" fill="#93C5FD">In Progress</text>
+
+  <rect x="216" y="240" width="346" height="58" rx="10" fill="#0E172E" stroke="#1E3A5F"/>
+  <text x="234" y="265" font-family="sans-serif" font-weight="600" font-size="13" fill="#E2E8F0">Wi-Fi Router · Floor 3</text>
+  <text x="234" y="284" font-family="monospace" font-size="11" fill="#94A3B8">Ticket #HC-119 · Logged</text>
+  <rect x="466" y="257" width="80" height="24" rx="12" fill="#3B0764"/>
+  <text x="506" y="273" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="11" fill="#D8B4FE">Pending</text>
+</svg>
